@@ -28,7 +28,7 @@ The app is intentionally simple: provide inputs, click Predict House Price, and 
 
 ## Quick Links
 
-- Live Demo: https://your-app-name.streamlit.app
+- Live Demo: [https://your-app-name.streamlit.app](https://house-price-predictor-vinybxtrgfovseb4qpfbns.streamlit.app/)
 - Run App: streamlit run app.py
 - Train Model: python src/train.py
 
